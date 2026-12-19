@@ -12080,85 +12080,85 @@
     "countered_by": [
       {
         "hero_id": 90,
-        "delta": -0.069,
+        "delta": -0.0693,
         "reason": "Keeper of the Light blasts a lane with Illuminate and recharges the team's mana — Warlock is squishy and gets blown up quickly.",
         "reason_th": "Keeper of the Light ยิงเลนด้วย Illuminate และเติมมานาให้ทีม — Warlock ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
         "hero_id": 83,
-        "delta": -0.0639,
+        "delta": -0.0643,
         "reason": "Treant Protector heals allies invisibly and roots a target with Overgrowth, and Warlock is squishy and gets blown up quickly.",
         "reason_th": "Treant Protector ฮีลเพื่อนแบบล่องหนและรูทเป้าด้วย Overgrowth ส่วน Warlock ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
         "hero_id": 79,
-        "delta": -0.0623,
+        "delta": -0.0594,
         "reason": "Shadow Demon isolates a target with Disruption and slows it to a crawl with Demonic Purge, and Warlock can't survive the burst.",
         "reason_th": "Shadow Demon แยกเป้าด้วย Disruption และสโลว์จนคลานด้วย Demonic Purge และ Warlock ไม่รอดจากเบิร์สต์นั้น"
       },
       {
         "hero_id": 3,
-        "delta": -0.0483,
+        "delta": -0.0485,
         "reason": "Bane single-handedly removes a hero from the fight with Fiend's Grip, while Warlock is squishy and gets blown up quickly.",
         "reason_th": "Bane ถอดฮีโร่หนึ่งตัวออกจากการต่อสู้ได้ด้วย Fiend's Grip ขณะที่ Warlock ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
         "hero_id": 93,
-        "delta": -0.0412,
+        "delta": -0.0469,
         "reason": "Slark steals stats with Essence Shift and escapes in the dark with Shadow Dance, more damage than Warlock's low HP can take.",
         "reason_th": "Slark ขโมยสเตตัสด้วย Essence Shift และหนีในความมืดด้วย Shadow Dance ซึ่ง Warlock เลือดน้อยเกินจะรับไหว"
       },
       {
         "hero_id": 65,
-        "delta": -0.0384,
+        "delta": -0.0407,
         "reason": "Batrider lassos a target with Flaming Lasso and drags it into the team, catching Warlock out of position.",
         "reason_th": "Batrider ล็อกเป้าด้วย Flaming Lasso แล้วลากเข้าหาทีม จับ Warlock ได้ตอนยืนผิดตำแหน่ง"
       },
       {
         "hero_id": 100,
-        "delta": -0.0382,
+        "delta": -0.0386,
         "reason": "Tusk isolates a target with Snowball and Walrus Punch — Warlock is squishy and gets blown up quickly.",
         "reason_th": "Tusk แยกเป้าหมายด้วย Snowball และ Walrus Punch — Warlock ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
-        "hero_id": 15,
-        "delta": -0.0373,
-        "reason": "Razor steals damage with Static Link and chases with Plasma Field, and Warlock is squishy and gets blown up quickly.",
-        "reason_th": "Razor ขโมยดาเมจด้วย Static Link และไล่ด้วย Plasma Field และ Warlock ตัวบางและถูกเก็บได้ไวมาก"
-      },
-      {
-        "hero_id": 106,
-        "delta": -0.0371,
-        "reason": "Ember Spirit dashes around with Sleight of Fist and Fire Remnant to dodge and burst, and Warlock can't survive the burst.",
-        "reason_th": "Ember Spirit พุ่งไปมาด้วย Sleight of Fist และ Fire Remnant เพื่อหลบและเบิร์สต์ และ Warlock ไม่รอดจากเบิร์สต์นั้น"
-      },
-      {
         "hero_id": 17,
-        "delta": -0.0369,
-        "reason": "Storm Spirit zips around the map with Ball Lightning to pick off stragglers, more damage than Warlock's low HP can take.",
-        "reason_th": "Storm Spirit ซิ่งทั่วแมพด้วย Ball Lightning เพื่อเก็บคนที่หลุดกลุ่ม ซึ่ง Warlock เลือดน้อยเกินจะรับไหว"
+        "delta": -0.0373,
+        "reason": "Storm Spirit zips around the map with Ball Lightning to pick off stragglers, and Warlock can't survive the burst.",
+        "reason_th": "Storm Spirit ซิ่งทั่วแมพด้วย Ball Lightning เพื่อเก็บคนที่หลุดกลุ่ม และ Warlock ไม่รอดจากเบิร์สต์นั้น"
+      },
+      {
+        "hero_id": 25,
+        "delta": -0.0371,
+        "reason": "Lina deletes squishy targets with huge single-target burst, more damage than Warlock's low HP can take.",
+        "reason_th": "Lina ลบเป้าหมายตัวบางด้วยเบิร์สต์เดี่ยวที่รุนแรง ซึ่ง Warlock เลือดน้อยเกินจะรับไหว"
       },
       {
         "hero_id": 40,
-        "delta": -0.0369,
+        "delta": -0.0371,
         "reason": "Venomancer blankets fights in Poison Nova and Plague Wards — Warlock is squishy and gets blown up quickly.",
         "reason_th": "Venomancer ปกคลุมการต่อสู้ด้วย Poison Nova และ Plague Ward — Warlock ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
         "hero_id": 155,
-        "delta": -0.0358,
-        "reason": "Largo controls space and tanks the frontline with heavy disables; meanwhile Warlock is squishy and gets blown up quickly.",
-        "reason_th": "Largo คุมพื้นที่และยืนถือแถวหน้าด้วยการคุมหนัก ๆ ส่วน Warlock ตัวบางและถูกเก็บได้ไวมาก"
+        "delta": -0.0362,
+        "reason": "Largo controls space and tanks the frontline with heavy disables, and Warlock is squishy and gets blown up quickly.",
+        "reason_th": "Largo คุมพื้นที่และยืนถือแถวหน้าด้วยการคุมหนัก ๆ และ Warlock ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
-        "hero_id": 25,
+        "hero_id": 15,
+        "delta": -0.0359,
+        "reason": "Razor steals damage with Static Link and chases with Plasma Field; meanwhile Warlock is squishy and gets blown up quickly.",
+        "reason_th": "Razor ขโมยดาเมจด้วย Static Link และไล่ด้วย Plasma Field ส่วน Warlock ตัวบางและถูกเก็บได้ไวมาก"
+      },
+      {
+        "hero_id": 106,
         "delta": -0.0339,
-        "reason": "Lina deletes squishy targets with huge single-target burst, and Warlock can't survive the burst.",
-        "reason_th": "Lina ลบเป้าหมายตัวบางด้วยเบิร์สต์เดี่ยวที่รุนแรง และ Warlock ไม่รอดจากเบิร์สต์นั้น"
+        "reason": "Ember Spirit dashes around with Sleight of Fist and Fire Remnant to dodge and burst, and Warlock can't survive the burst.",
+        "reason_th": "Ember Spirit พุ่งไปมาด้วย Sleight of Fist และ Fire Remnant เพื่อหลบและเบิร์สต์ และ Warlock ไม่รอดจากเบิร์สต์นั้น"
       },
       {
         "hero_id": 1,
-        "delta": -0.0311,
+        "delta": -0.0313,
         "reason": "Anti-Mage burns away the mana of spell-reliant heroes and blinks out of danger, more damage than Warlock's low HP can take.",
         "reason_th": "Anti-Mage เผามานาของฮีโร่ที่พึ่งสกิลและ blink หนีจากอันตราย ซึ่ง Warlock เลือดน้อยเกินจะรับไหว"
       }
@@ -12166,87 +12166,87 @@
     "counters": [
       {
         "hero_id": 35,
-        "delta": 0.0581,
+        "delta": 0.0578,
         "reason": "Warlock's disables stop Sniper from farming freely or fighting back.",
         "reason_th": "สกิลคุมของ Warlock ทำให้ Sniper ฟาร์มหรือสู้กลับได้ไม่สะดวก"
       },
       {
         "hero_id": 68,
-        "delta": 0.0503,
+        "delta": 0.0562,
         "reason": "Ancient Apparition is squishy and immobile with no escape, and Warlock is well placed to exploit it.",
         "reason_th": "Ancient Apparition ตัวบางและเคลื่อนที่ช้าไม่มีสกิลหนี และ Warlock อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
       },
       {
         "hero_id": 6,
-        "delta": 0.0472,
+        "delta": 0.047,
         "reason": "Drow Ranger is helpless when gap-closed and her aura drops near enemies, and Warlock's lockdown makes the early game miserable.",
         "reason_th": "Drow Ranger ทำอะไรไม่ได้เมื่อโดนเข้าระยะ และออร่าหายเมื่ออยู่ใกล้ศัตรู และสกิลล็อกของ Warlock ทำให้ต้นเกมลำบากมาก"
       },
       {
         "hero_id": 60,
-        "delta": 0.043,
+        "delta": 0.0461,
         "reason": "Warlock can chain-disable Night Stalker before Night Stalker's items come online.",
         "reason_th": "Warlock ร้อยสกิลคุมใส่ Night Stalker ได้ก่อนที่ไอเทมของ Night Stalker จะมาครบ"
       },
       {
         "hero_id": 87,
-        "delta": 0.042,
+        "delta": 0.0417,
         "reason": "Warlock tends to have the edge here: Disruptor is squishy and gets blown up quickly.",
         "reason_th": "Warlock มักได้เปรียบในแมตช์นี้ เพราะ Disruptor ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
         "hero_id": 27,
-        "delta": 0.0408,
+        "delta": 0.0404,
         "reason": "Shadow Shaman is squishy and gets blown up quickly, which suits Warlock's game plan.",
         "reason_th": "Shadow Shaman ตัวบางและถูกเก็บได้ไวมาก ซึ่งเข้าทางแผนการเล่นของ Warlock"
       },
       {
         "hero_id": 69,
-        "delta": 0.0384,
+        "delta": 0.0381,
         "reason": "Warlock's disables stop Doom from farming freely or fighting back.",
         "reason_th": "สกิลคุมของ Warlock ทำให้ Doom ฟาร์มหรือสู้กลับได้ไม่สะดวก"
       },
       {
-        "hero_id": 105,
-        "delta": 0.0377,
-        "reason": "Techies is squishy and gets blown up quickly, and Warlock is well placed to exploit it.",
-        "reason_th": "Techies ตัวบางและถูกเก็บได้ไวมาก และ Warlock อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
-      },
-      {
         "hero_id": 71,
-        "delta": 0.0343,
+        "delta": 0.0379,
         "reason": "Spirit Breaker lives on escapes, and Warlock's lockdown lands before Spirit Breaker can use them.",
         "reason_th": "Spirit Breaker พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Warlock จับได้ก่อนจะหนีทัน"
       },
       {
+        "hero_id": 105,
+        "delta": 0.0344,
+        "reason": "Techies is squishy and gets blown up quickly, and Warlock is well placed to exploit it.",
+        "reason_th": "Techies ตัวบางและถูกเก็บได้ไวมาก และ Warlock อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
+      },
+      {
+        "hero_id": 131,
+        "delta": 0.0319,
+        "reason": "Warlock's disables pin Ringmaster in place, taking away the mobility Ringmaster depends on.",
+        "reason_th": "สกิลคุมของ Warlock ตรึง Ringmaster ไว้กับที่ ตัดความคล่องตัวที่ Ringmaster ต้องพึ่ง"
+      },
+      {
         "hero_id": 5,
-        "delta": 0.0312,
+        "delta": 0.031,
         "reason": "Warlock tends to have the edge here: Crystal Maiden is slow, squishy, and easily killed once caught.",
         "reason_th": "Warlock มักได้เปรียบในแมตช์นี้ เพราะ Crystal Maiden เดินช้า ตัวบาง และตายง่ายเมื่อโดนจับได้"
       },
       {
         "hero_id": 101,
-        "delta": 0.0305,
+        "delta": 0.0302,
         "reason": "Skywrath Mage is one of the squishiest heroes and dies to any lockdown, which suits Warlock's game plan.",
         "reason_th": "Skywrath Mage เป็นหนึ่งในฮีโร่ที่ตัวบางที่สุดและตายให้กับการคุมทุกชนิด ซึ่งเข้าทางแผนการเล่นของ Warlock"
       },
       {
+        "hero_id": 16,
+        "delta": 0.0286,
+        "reason": "Sand King is fragile under focus, and Warlock has the lockdown to exploit that.",
+        "reason_th": "Sand King ตัวเปราะเมื่อโดนโฟกัส และ Warlock มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
+      },
+      {
         "hero_id": 2,
-        "delta": 0.0304,
+        "delta": 0.0279,
         "reason": "Axe is melee with no escape and easy to kite, and Warlock's lockdown makes the early game miserable.",
         "reason_th": "Axe เป็นสายประชิดที่ไม่มีสกิลหนีและถูกไคต์ได้ง่าย และสกิลล็อกของ Warlock ทำให้ต้นเกมลำบากมาก"
-      },
-      {
-        "hero_id": 16,
-        "delta": 0.0288,
-        "reason": "Warlock's disables pin Sand King in place, taking away the mobility Sand King depends on.",
-        "reason_th": "สกิลคุมของ Warlock ตรึง Sand King ไว้กับที่ ตัดความคล่องตัวที่ Sand King ต้องพึ่ง"
-      },
-      {
-        "hero_id": 131,
-        "delta": 0.0283,
-        "reason": "Ringmaster is squishy and gets blown up quickly, and Warlock has the lockdown to exploit that.",
-        "reason_th": "Ringmaster ตัวบางและถูกเก็บได้ไวมาก และ Warlock มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
       }
     ],
     "synergies": [
@@ -32476,173 +32476,173 @@
     "countered_by": [
       {
         "hero_id": 106,
-        "delta": -0.0629,
+        "delta": -0.0582,
         "reason": "Ember Spirit dashes around with Sleight of Fist and Fire Remnant to dodge and burst, and the lockdown cancels Magnus's escape.",
         "reason_th": "Ember Spirit พุ่งไปมาด้วย Sleight of Fist และ Fire Remnant เพื่อหลบและเบิร์สต์ และการล็อกตัดทางหนีของ Magnus"
       },
       {
-        "hero_id": 155,
+        "hero_id": 74,
         "delta": -0.0338,
-        "reason": "Largo controls space and tanks the frontline with heavy disables, so Magnus gets caught before escaping.",
-        "reason_th": "Largo คุมพื้นที่และยืนถือแถวหน้าด้วยการคุมหนัก ๆ ทำให้ Magnus หนีไม่รอด"
+        "reason": "Invoker combos Sun Strike, Meteor and a chain stun for huge AoE burst, so Magnus gets caught before escaping.",
+        "reason_th": "Invoker คอมโบ Sun Strike, Meteor และสตันต่อเนื่องเพื่อเบิร์สต์ AoE มหาศาล ทำให้ Magnus หนีไม่รอด"
+      },
+      {
+        "hero_id": 155,
+        "delta": -0.0322,
+        "reason": "Largo controls space and tanks the frontline with heavy disables, pinning Magnus down before any escape.",
+        "reason_th": "Largo คุมพื้นที่และยืนถือแถวหน้าด้วยการคุมหนัก ๆ จับ Magnus ได้ก่อนจะหนีทัน"
+      },
+      {
+        "hero_id": 79,
+        "delta": -0.0316,
+        "reason": "Shadow Demon isolates a target with Disruption and slows it to a crawl with Demonic Purge, and the lockdown cancels Magnus's escape.",
+        "reason_th": "Shadow Demon แยกเป้าด้วย Disruption และสโลว์จนคลานด้วย Demonic Purge และการล็อกตัดทางหนีของ Magnus"
       },
       {
         "hero_id": 100,
-        "delta": -0.0303,
-        "reason": "Tusk isolates a target with Snowball and Walrus Punch, pinning Magnus down before any escape.",
-        "reason_th": "Tusk แยกเป้าหมายด้วย Snowball และ Walrus Punch จับ Magnus ได้ก่อนจะหนีทัน"
-      },
-      {
-        "hero_id": 74,
-        "delta": -0.0294,
-        "reason": "Invoker combos Sun Strike, Meteor and a chain stun for huge AoE burst, and the lockdown cancels Magnus's escape.",
-        "reason_th": "Invoker คอมโบ Sun Strike, Meteor และสตันต่อเนื่องเพื่อเบิร์สต์ AoE มหาศาล และการล็อกตัดทางหนีของ Magnus"
+        "delta": -0.0282,
+        "reason": "Tusk isolates a target with Snowball and Walrus Punch, so Magnus gets caught before escaping.",
+        "reason_th": "Tusk แยกเป้าหมายด้วย Snowball และ Walrus Punch ทำให้ Magnus หนีไม่รอด"
       },
       {
         "hero_id": 11,
-        "delta": -0.0289,
+        "delta": -0.0266,
         "reason": "Shadow Fiend shreds armor and bursts targets down with stacked Souls, while Magnus is fragile under focus.",
         "reason_th": "Shadow Fiend ลดเกราะและเบิร์สต์เป้าหมายด้วยพลัง Souls ที่สะสมไว้ ขณะที่ Magnus ตัวเปราะเมื่อโดนโฟกัส"
       },
       {
         "hero_id": 98,
-        "delta": -0.028,
+        "delta": -0.0266,
         "reason": "Timbersaw shrugs off damage with Reactive Armor and chains Timber Chain, and Magnus is fragile under focus.",
         "reason_th": "Timbersaw ทนดาเมจด้วย Reactive Armor และร้อย Timber Chain และ Magnus ตัวเปราะเมื่อโดนโฟกัส"
       },
       {
-        "hero_id": 79,
-        "delta": -0.025,
-        "reason": "Shadow Demon isolates a target with Disruption and slows it to a crawl with Demonic Purge, so Magnus gets caught before escaping.",
-        "reason_th": "Shadow Demon แยกเป้าด้วย Disruption และสโลว์จนคลานด้วย Demonic Purge ทำให้ Magnus หนีไม่รอด"
+        "hero_id": 78,
+        "delta": -0.024,
+        "reason": "Brewmaster splits into elemental spirits that cyclone and stun during Primal Split, pinning Magnus down before any escape.",
+        "reason_th": "Brewmaster แยกเป็นวิญญาณธาตุที่ไซโคลนและสตันระหว่าง Primal Split จับ Magnus ได้ก่อนจะหนีทัน"
+      },
+      {
+        "hero_id": 105,
+        "delta": -0.0234,
+        "reason": "Techies litters the map with mines and bursts targets with Blast Off, and the lockdown cancels Magnus's escape.",
+        "reason_th": "Techies โปรยทุ่นระเบิดทั่วแมพและเบิร์สต์เป้าด้วย Blast Off และการล็อกตัดทางหนีของ Magnus"
       },
       {
         "hero_id": 49,
-        "delta": -0.0222,
-        "reason": "Dragon Knight tanks fights in Dragon Form and stuns with Dragon Tail, pinning Magnus down before any escape.",
-        "reason_th": "Dragon Knight ทนการต่อสู้ในร่าง Dragon Form และสตันด้วย Dragon Tail จับ Magnus ได้ก่อนจะหนีทัน"
+        "delta": -0.0232,
+        "reason": "Dragon Knight tanks fights in Dragon Form and stuns with Dragon Tail, so Magnus gets caught before escaping.",
+        "reason_th": "Dragon Knight ทนการต่อสู้ในร่าง Dragon Form และสตันด้วย Dragon Tail ทำให้ Magnus หนีไม่รอด"
+      },
+      {
+        "hero_id": 26,
+        "delta": -0.0204,
+        "reason": "Lion chains two disables into a point-blank Finger of Death execute, pinning Magnus down before any escape.",
+        "reason_th": "Lion ร้อยสองสกิลคุมก่อนปิดจ๊อบด้วย Finger of Death ระยะประชิด จับ Magnus ได้ก่อนจะหนีทัน"
       },
       {
         "hero_id": 38,
-        "delta": -0.0205,
+        "delta": -0.0191,
         "reason": "Beastmaster summons hawks and boars and locks a target with Primal Roar, and the lockdown cancels Magnus's escape.",
         "reason_th": "Beastmaster เรียกเหยี่ยวและหมูป่า และล็อกเป้าด้วย Primal Roar และการล็อกตัดทางหนีของ Magnus"
       },
       {
         "hero_id": 71,
-        "delta": -0.0204,
+        "delta": -0.0188,
         "reason": "Spirit Breaker charges across the map to stun and isolate a single target, so Magnus gets caught before escaping.",
         "reason_th": "Spirit Breaker Charge ข้ามแมพเพื่อสตันและแยกเป้าหมายเดี่ยว ทำให้ Magnus หนีไม่รอด"
       },
       {
-        "hero_id": 105,
-        "delta": -0.0192,
-        "reason": "Techies litters the map with mines and bursts targets with Blast Off, pinning Magnus down before any escape.",
-        "reason_th": "Techies โปรยทุ่นระเบิดทั่วแมพและเบิร์สต์เป้าด้วย Blast Off จับ Magnus ได้ก่อนจะหนีทัน"
-      },
-      {
-        "hero_id": 26,
-        "delta": -0.0191,
-        "reason": "Lion chains two disables into a point-blank Finger of Death execute, and the lockdown cancels Magnus's escape.",
-        "reason_th": "Lion ร้อยสองสกิลคุมก่อนปิดจ๊อบด้วย Finger of Death ระยะประชิด และการล็อกตัดทางหนีของ Magnus"
-      },
-      {
         "hero_id": 129,
-        "delta": -0.019,
-        "reason": "Mars spears enemies into Arena of Blood and blocks ranged attacks, so Magnus gets caught before escaping.",
-        "reason_th": "Mars พุ่งหอกดันศัตรูเข้า Arena of Blood และบล็อกการโจมตีระยะไกล ทำให้ Magnus หนีไม่รอด"
-      },
-      {
-        "hero_id": 108,
-        "delta": -0.0175,
-        "reason": "Underlord controls space with Firestorm and Pit of Malice while tanking fights, pinning Magnus down before any escape.",
-        "reason_th": "Underlord คุมพื้นที่ด้วย Firestorm และ Pit of Malice พร้อมทนการต่อสู้ จับ Magnus ได้ก่อนจะหนีทัน"
+        "delta": -0.017,
+        "reason": "Mars spears enemies into Arena of Blood and blocks ranged attacks, pinning Magnus down before any escape.",
+        "reason_th": "Mars พุ่งหอกดันศัตรูเข้า Arena of Blood และบล็อกการโจมตีระยะไกล จับ Magnus ได้ก่อนจะหนีทัน"
       }
     ],
     "counters": [
       {
         "hero_id": 101,
-        "delta": 0.0627,
+        "delta": 0.0642,
         "reason": "Skywrath Mage is one of the squishiest heroes and dies to any lockdown, which Magnus's burst punishes hard.",
         "reason_th": "Skywrath Mage เป็นหนึ่งในฮีโร่ที่ตัวบางที่สุดและตายให้กับการคุมทุกชนิด ซึ่งโดนเบิร์สต์ของ Magnus ลงโทษหนัก"
       },
       {
         "hero_id": 96,
-        "delta": 0.0364,
+        "delta": 0.0376,
         "reason": "Centaur Warrunner lives on escapes, and Magnus's lockdown lands before Centaur Warrunner can use them.",
         "reason_th": "Centaur Warrunner พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Magnus จับได้ก่อนจะหนีทัน"
       },
       {
         "hero_id": 123,
-        "delta": 0.0307,
+        "delta": 0.0327,
         "reason": "Magnus's disables pin Hoodwink in place, taking away the mobility Hoodwink depends on.",
         "reason_th": "สกิลคุมของ Magnus ตรึง Hoodwink ไว้กับที่ ตัดความคล่องตัวที่ Hoodwink ต้องพึ่ง"
       },
       {
+        "hero_id": 39,
+        "delta": 0.0307,
+        "reason": "Queen of Pain is fragile and dies to lockdown that pins her in place, and Magnus has the lockdown to exploit that.",
+        "reason_th": "Queen of Pain ตัวเปราะและตายให้กับการคุมที่ตรึงอยู่กับที่ และ Magnus มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
+      },
+      {
         "hero_id": 14,
-        "delta": 0.0303,
+        "delta": 0.0285,
         "reason": "Pudge is slow and can be kited, and Magnus is well placed to exploit it.",
         "reason_th": "Pudge เคลื่อนที่ช้าและถูกไคต์ได้ และ Magnus อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
       },
       {
-        "hero_id": 110,
-        "delta": 0.0303,
-        "reason": "Phoenix is squishy and gets blown up quickly, and Magnus has the lockdown to exploit that.",
-        "reason_th": "Phoenix ตัวบางและถูกเก็บได้ไวมาก และ Magnus มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
-      },
-      {
-        "hero_id": 39,
-        "delta": 0.0288,
-        "reason": "Queen of Pain lives on escapes, and Magnus's lockdown lands before Queen of Pain can use them.",
-        "reason_th": "Queen of Pain พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Magnus จับได้ก่อนจะหนีทัน"
-      },
-      {
-        "hero_id": 2,
-        "delta": 0.027,
-        "reason": "Magnus's disables stop Axe from farming freely or fighting back.",
-        "reason_th": "สกิลคุมของ Magnus ทำให้ Axe ฟาร์มหรือสู้กลับได้ไม่สะดวก"
-      },
-      {
         "hero_id": 48,
-        "delta": 0.0267,
+        "delta": 0.0285,
         "reason": "Magnus can burst Luna from full health before Luna gets to act.",
         "reason_th": "Magnus เบิร์สต์ Luna จากเลือดเต็มให้ตายได้ก่อนที่ Luna จะได้ทำอะไร"
       },
       {
+        "hero_id": 110,
+        "delta": 0.0285,
+        "reason": "Phoenix lives on escapes, and Magnus's lockdown lands before Phoenix can use them.",
+        "reason_th": "Phoenix พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Magnus จับได้ก่อนจะหนีทัน"
+      },
+      {
+        "hero_id": 102,
+        "delta": 0.0254,
+        "reason": "Magnus's disables stop Abaddon from farming freely or fighting back.",
+        "reason_th": "สกิลคุมของ Magnus ทำให้ Abaddon ฟาร์มหรือสู้กลับได้ไม่สะดวก"
+      },
+      {
         "hero_id": 19,
-        "delta": 0.0257,
+        "delta": 0.0247,
         "reason": "Tiny is melee with no escape and easy to kite, and Magnus's lockdown makes the early game miserable.",
         "reason_th": "Tiny เป็นสายประชิดที่ไม่มีสกิลหนีและถูกไคต์ได้ง่าย และสกิลล็อกของ Magnus ทำให้ต้นเกมลำบากมาก"
       },
       {
+        "hero_id": 2,
+        "delta": 0.0245,
+        "reason": "Magnus can chain-disable Axe before Axe's items come online.",
+        "reason_th": "Magnus ร้อยสกิลคุมใส่ Axe ได้ก่อนที่ไอเทมของ Axe จะมาครบ"
+      },
+      {
         "hero_id": 126,
-        "delta": 0.0213,
+        "delta": 0.023,
         "reason": "Magnus's disables pin Void Spirit in place, taking away the mobility Void Spirit depends on.",
         "reason_th": "สกิลคุมของ Magnus ตรึง Void Spirit ไว้กับที่ ตัดความคล่องตัวที่ Void Spirit ต้องพึ่ง"
       },
       {
-        "hero_id": 65,
-        "delta": 0.0197,
-        "reason": "Batrider is squishy and gets blown up quickly, and Magnus has the lockdown to exploit that.",
-        "reason_th": "Batrider ตัวบางและถูกเก็บได้ไวมาก และ Magnus มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
+        "hero_id": 112,
+        "delta": 0.021,
+        "reason": "Winter Wyvern has too little HP to survive Magnus's magical burst.",
+        "reason_th": "Winter Wyvern เลือดน้อยเกินกว่าจะรอดจากเบิร์สต์เวทย์ของ Magnus"
+      },
+      {
+        "hero_id": 119,
+        "delta": 0.02,
+        "reason": "Dark Willow is squishy and gets blown up quickly, and Magnus has the lockdown to exploit that.",
+        "reason_th": "Dark Willow ตัวบางและถูกเก็บได้ไวมาก และ Magnus มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
       },
       {
         "hero_id": 84,
-        "delta": 0.0181,
+        "delta": 0.0193,
         "reason": "Magnus tends to have the edge here: Ogre Magi is slow and can be kited.",
         "reason_th": "Magnus มักได้เปรียบในแมตช์นี้ เพราะ Ogre Magi เคลื่อนที่ช้าและถูกไคต์ได้"
-      },
-      {
-        "hero_id": 102,
-        "delta": 0.0165,
-        "reason": "Magnus can chain-disable Abaddon before Abaddon's items come online.",
-        "reason_th": "Magnus ร้อยสกิลคุมใส่ Abaddon ได้ก่อนที่ไอเทมของ Abaddon จะมาครบ"
-      },
-      {
-        "hero_id": 135,
-        "delta": 0.0165,
-        "reason": "Magnus's disables stop Dawnbreaker from farming freely or fighting back.",
-        "reason_th": "สกิลคุมของ Magnus ทำให้ Dawnbreaker ฟาร์มหรือสู้กลับได้ไม่สะดวก"
       }
     ],
     "synergies": [
@@ -32840,173 +32840,173 @@
     "countered_by": [
       {
         "hero_id": 83,
-        "delta": -0.0649,
+        "delta": -0.0639,
         "reason": "Treant Protector heals allies invisibly and roots a target with Overgrowth, and the lockdown cancels Timbersaw's escape.",
         "reason_th": "Treant Protector ฮีลเพื่อนแบบล่องหนและรูทเป้าด้วย Overgrowth และการล็อกตัดทางหนีของ Timbersaw"
       },
       {
-        "hero_id": 155,
-        "delta": -0.0568,
-        "reason": "Largo controls space and tanks the frontline with heavy disables, so Timbersaw gets caught before escaping.",
-        "reason_th": "Largo คุมพื้นที่และยืนถือแถวหน้าด้วยการคุมหนัก ๆ ทำให้ Timbersaw หนีไม่รอด"
+        "hero_id": 69,
+        "delta": -0.058,
+        "reason": "Doom silences and disarms a key hero for a full 16 seconds with Doom, so Timbersaw gets caught before escaping.",
+        "reason_th": "Doom ไซเลนซ์และปลดอาวุธฮีโร่สำคัญนานถึง 16 วินาทีด้วย Doom ทำให้ Timbersaw หนีไม่รอด"
       },
       {
         "hero_id": 3,
-        "delta": -0.0555,
+        "delta": -0.0559,
         "reason": "Bane single-handedly removes a hero from the fight with Fiend's Grip, pinning Timbersaw down before any escape.",
         "reason_th": "Bane ถอดฮีโร่หนึ่งตัวออกจากการต่อสู้ได้ด้วย Fiend's Grip จับ Timbersaw ได้ก่อนจะหนีทัน"
       },
       {
-        "hero_id": 69,
-        "delta": -0.0545,
-        "reason": "Doom silences and disarms a key hero for a full 16 seconds with Doom, and the lockdown cancels Timbersaw's escape.",
-        "reason_th": "Doom ไซเลนซ์และปลดอาวุธฮีโร่สำคัญนานถึง 16 วินาทีด้วย Doom และการล็อกตัดทางหนีของ Timbersaw"
+        "hero_id": 155,
+        "delta": -0.0515,
+        "reason": "Largo controls space and tanks the frontline with heavy disables, and the lockdown cancels Timbersaw's escape.",
+        "reason_th": "Largo คุมพื้นที่และยืนถือแถวหน้าด้วยการคุมหนัก ๆ และการล็อกตัดทางหนีของ Timbersaw"
       },
       {
         "hero_id": 131,
-        "delta": -0.0492,
+        "delta": -0.0498,
         "reason": "Ringmaster tangles the enemy with Tame the Beasts and Escape Act tricks, so Timbersaw gets caught before escaping.",
         "reason_th": "Ringmaster พันศัตรูด้วย Tame the Beasts และลูกเล่น Escape Act ทำให้ Timbersaw หนีไม่รอด"
       },
       {
         "hero_id": 88,
-        "delta": -0.048,
+        "delta": -0.0484,
         "reason": "Nyx Assassin blinks in with Impale and Spiked Carapace to punish casters, pinning Timbersaw down before any escape.",
         "reason_th": "Nyx Assassin blink เข้ามาด้วย Impale และ Spiked Carapace เพื่อลงโทษสายคาสเตอร์ จับ Timbersaw ได้ก่อนจะหนีทัน"
       },
       {
         "hero_id": 65,
-        "delta": -0.0468,
+        "delta": -0.0474,
         "reason": "Batrider lassos a target with Flaming Lasso and drags it into the team, and the lockdown cancels Timbersaw's escape.",
         "reason_th": "Batrider ล็อกเป้าด้วย Flaming Lasso แล้วลากเข้าหาทีม และการล็อกตัดทางหนีของ Timbersaw"
       },
       {
         "hero_id": 5,
-        "delta": -0.0419,
+        "delta": -0.0423,
         "reason": "Crystal Maiden bursts targets down with magical nukes, so Timbersaw gets caught before escaping.",
         "reason_th": "Crystal Maiden เบิร์สต์เป้าหมายให้ตายด้วยสกิลเวทย์ ทำให้ Timbersaw หนีไม่รอด"
       },
       {
         "hero_id": 39,
-        "delta": -0.0392,
+        "delta": -0.0422,
         "reason": "Queen of Pain blinks in, bursts a target, and blinks out before retaliation, while Timbersaw struggles against pure damage and break effects.",
         "reason_th": "Queen of Pain blink เข้ามาเบิร์สต์เป้าหมายแล้ว blink ออกก่อนโดนสวน ขณะที่ Timbersaw ลำบากเมื่อเจอ pure damage และเอฟเฟกต์ Break"
       },
       {
-        "hero_id": 93,
-        "delta": -0.0376,
-        "reason": "Slark steals stats with Essence Shift and escapes in the dark with Shadow Dance, pinning Timbersaw down before any escape.",
-        "reason_th": "Slark ขโมยสเตตัสด้วย Essence Shift และหนีในความมืดด้วย Shadow Dance จับ Timbersaw ได้ก่อนจะหนีทัน"
+        "hero_id": 79,
+        "delta": -0.038,
+        "reason": "Shadow Demon isolates a target with Disruption and slows it to a crawl with Demonic Purge, pinning Timbersaw down before any escape.",
+        "reason_th": "Shadow Demon แยกเป้าด้วย Disruption และสโลว์จนคลานด้วย Demonic Purge จับ Timbersaw ได้ก่อนจะหนีทัน"
       },
       {
         "hero_id": 70,
-        "delta": -0.037,
+        "delta": -0.0377,
         "reason": "Ursa melts single targets with stacking Fury Swipes once locked on, and the lockdown cancels Timbersaw's escape.",
         "reason_th": "Ursa ละลายเป้าหมายเดี่ยวด้วย Fury Swipes ที่สะสมเมื่อจับเป้าได้ และการล็อกตัดทางหนีของ Timbersaw"
       },
       {
         "hero_id": 52,
-        "delta": -0.0369,
+        "delta": -0.0373,
         "reason": "Leshrac melts everything around him with Diabolic Edict and Pulse Nova, so Timbersaw gets caught before escaping.",
         "reason_th": "Leshrac ละลายทุกอย่างรอบตัวด้วย Diabolic Edict และ Pulse Nova ทำให้ Timbersaw หนีไม่รอด"
       },
       {
         "hero_id": 80,
-        "delta": -0.0355,
+        "delta": -0.0358,
         "reason": "Lone Druid snowballs with a tanky Spirit Bear that carries the items, and Timbersaw struggles against pure damage and break effects.",
         "reason_th": "Lone Druid สโนว์บอลด้วย Spirit Bear ที่ถึกและถือไอเทม และ Timbersaw ลำบากเมื่อเจอ pure damage และเอฟเฟกต์ Break"
       },
       {
-        "hero_id": 79,
-        "delta": -0.0352,
-        "reason": "Shadow Demon isolates a target with Disruption and slows it to a crawl with Demonic Purge, pinning Timbersaw down before any escape.",
-        "reason_th": "Shadow Demon แยกเป้าด้วย Disruption และสโลว์จนคลานด้วย Demonic Purge จับ Timbersaw ได้ก่อนจะหนีทัน"
+        "hero_id": 93,
+        "delta": -0.0346,
+        "reason": "Slark steals stats with Essence Shift and escapes in the dark with Shadow Dance, pinning Timbersaw down before any escape.",
+        "reason_th": "Slark ขโมยสเตตัสด้วย Essence Shift และหนีในความมืดด้วย Shadow Dance จับ Timbersaw ได้ก่อนจะหนีทัน"
       }
     ],
     "counters": [
       {
         "hero_id": 53,
-        "delta": 0.0653,
+        "delta": 0.0647,
         "reason": "Nature's Prophet's right-clicks struggle to get through Timbersaw's tankiness.",
         "reason_th": "ดาเมจกายภาพของ Nature's Prophet ตีไม่เข้าความถึกของ Timbersaw"
       },
       {
         "hero_id": 105,
-        "delta": 0.0562,
+        "delta": 0.0582,
         "reason": "Timbersaw catches Techies out of position, and Techies is squishy and gets blown up quickly.",
         "reason_th": "Timbersaw จับ Techies ได้ตอนยืนผิดตำแหน่ง และ Techies ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
-        "hero_id": 135,
-        "delta": 0.0538,
-        "reason": "Timbersaw out-trades Dawnbreaker in melee range.",
-        "reason_th": "Timbersaw เทรดดาเมจชนะ Dawnbreaker ในระยะประชิด"
-      },
-      {
         "hero_id": 123,
-        "delta": 0.053,
+        "delta": 0.056,
         "reason": "Hoodwink is fragile and dies if her escape is cut off, which makes Hoodwink an easy pickoff for Timbersaw.",
         "reason_th": "Hoodwink ตัวบางและตายถ้าทางหนีถูกตัด ทำให้เป็นเป้าเก็บง่ายสำหรับ Timbersaw"
       },
       {
+        "hero_id": 135,
+        "delta": 0.0534,
+        "reason": "Timbersaw out-trades Dawnbreaker in melee range.",
+        "reason_th": "Timbersaw เทรดดาเมจชนะ Dawnbreaker ในระยะประชิด"
+      },
+      {
         "hero_id": 6,
-        "delta": 0.0464,
+        "delta": 0.046,
         "reason": "Timbersaw soaks Drow Ranger's physical damage and wins the long fight.",
         "reason_th": "Timbersaw รับดาเมจกายภาพของ Drow Ranger ไว้ได้และชนะในไฟต์ที่ยืดเยื้อ"
       },
       {
         "hero_id": 129,
-        "delta": 0.0462,
+        "delta": 0.0455,
         "reason": "Mars has to fight Timbersaw up close, where Timbersaw is stronger and tankier.",
         "reason_th": "Mars ต้องสู้กับ Timbersaw ในระยะประชิด ซึ่ง Timbersaw ทั้งแรงกว่าและถึกกว่า"
       },
       {
         "hero_id": 1,
-        "delta": 0.0437,
+        "delta": 0.0434,
         "reason": "Anti-Mage needs long fights to deal damage, and Timbersaw is built to survive them.",
         "reason_th": "Anti-Mage ต้องการไฟต์ยาวเพื่อทำดาเมจ แต่ Timbersaw ยืนระยะในไฟต์แบบนั้นได้สบาย"
       },
       {
-        "hero_id": 87,
-        "delta": 0.0378,
-        "reason": "Disruptor can't get away once Timbersaw commits to a gank.",
-        "reason_th": "Disruptor หนีไม่พ้นเมื่อ Timbersaw ตัดสินใจเข้าแกงค์"
+        "hero_id": 25,
+        "delta": 0.0353,
+        "reason": "Lina can't get away once Timbersaw commits to a gank.",
+        "reason_th": "Lina หนีไม่พ้นเมื่อ Timbersaw ตัดสินใจเข้าแกงค์"
       },
       {
-        "hero_id": 25,
-        "delta": 0.0357,
-        "reason": "Timbersaw catches Lina out of position, and Lina is fragile and dies quickly to early lockdown.",
-        "reason_th": "Timbersaw จับ Lina ได้ตอนยืนผิดตำแหน่ง และ Lina ตัวเปราะและตายไวเมื่อโดนล็อกตั้งแต่ต้นเกม"
+        "hero_id": 87,
+        "delta": 0.0347,
+        "reason": "Timbersaw catches Disruptor out of position, and Disruptor is squishy and gets blown up quickly.",
+        "reason_th": "Timbersaw จับ Disruptor ได้ตอนยืนผิดตำแหน่ง และ Disruptor ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
         "hero_id": 100,
-        "delta": 0.0329,
+        "delta": 0.0322,
         "reason": "Tusk is fragile under focus, and Timbersaw is well placed to exploit it.",
         "reason_th": "Tusk ตัวเปราะเมื่อโดนโฟกัส และ Timbersaw อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
       },
       {
-        "hero_id": 96,
-        "delta": 0.0323,
-        "reason": "Timbersaw tends to have the edge here: Centaur Warrunner is vulnerable once its escape and cooldowns are down.",
-        "reason_th": "Timbersaw มักได้เปรียบในแมตช์นี้ เพราะ Centaur Warrunner เสี่ยงตายเมื่อสกิลหนีและคูลดาวน์หมด"
-      },
-      {
-        "hero_id": 29,
-        "delta": 0.0288,
-        "reason": "Tidehunter is melee with no escape and easy to kite, and Timbersaw wins the melee brawl.",
-        "reason_th": "Tidehunter เป็นสายประชิดที่ไม่มีสกิลหนีและถูกไคต์ได้ง่าย และ Timbersaw ชนะการตะลุมบอนระยะประชิด"
-      },
-      {
         "hero_id": 9,
-        "delta": 0.0285,
+        "delta": 0.0311,
         "reason": "Mirana's right-clicks struggle to get through Timbersaw's tankiness.",
         "reason_th": "ดาเมจกายภาพของ Mirana ตีไม่เข้าความถึกของ Timbersaw"
       },
       {
-        "hero_id": 110,
-        "delta": 0.0282,
-        "reason": "Phoenix is squishy and gets blown up quickly, which makes Phoenix an easy pickoff for Timbersaw.",
-        "reason_th": "Phoenix ตัวบางและถูกเก็บได้ไวมาก ทำให้เป็นเป้าเก็บง่ายสำหรับ Timbersaw"
+        "hero_id": 96,
+        "delta": 0.0292,
+        "reason": "Timbersaw tends to have the edge here: Centaur Warrunner is vulnerable once its escape and cooldowns are down.",
+        "reason_th": "Timbersaw มักได้เปรียบในแมตช์นี้ เพราะ Centaur Warrunner เสี่ยงตายเมื่อสกิลหนีและคูลดาวน์หมด"
+      },
+      {
+        "hero_id": 145,
+        "delta": 0.0287,
+        "reason": "Timbersaw soaks Kez's physical damage and wins the long fight.",
+        "reason_th": "Timbersaw รับดาเมจกายภาพของ Kez ไว้ได้และชนะในไฟต์ที่ยืดเยื้อ"
+      },
+      {
+        "hero_id": 7,
+        "delta": 0.0287,
+        "reason": "Earthshaker is fragile under focus, which suits Timbersaw's game plan.",
+        "reason_th": "Earthshaker ตัวเปราะเมื่อโดนโฟกัส ซึ่งเข้าทางแผนการเล่นของ Timbersaw"
       }
     ],
     "synergies": [
@@ -33187,85 +33187,85 @@
     "countered_by": [
       {
         "hero_id": 110,
-        "delta": -0.0595,
+        "delta": -0.0596,
         "reason": "Phoenix dives with Icarus Dive and stuns the team inside Supernova, shutting Bristleback down before the farm comes online.",
         "reason_th": "Phoenix ไดฟ์ด้วย Icarus Dive และสตันทีมภายใน Supernova และกด Bristleback ไม่ให้ขึ้นมาเป็นแครรี่ได้"
       },
       {
         "hero_id": 90,
-        "delta": -0.0475,
+        "delta": -0.0476,
         "reason": "Keeper of the Light blasts a lane with Illuminate and recharges the team's mana, keeping Bristleback from farming or fighting freely.",
         "reason_th": "Keeper of the Light ยิงเลนด้วย Illuminate และเติมมานาให้ทีม ทำให้ Bristleback ฟาร์มหรือสู้ได้ไม่สะดวก"
       },
       {
         "hero_id": 65,
-        "delta": -0.0466,
+        "delta": -0.0435,
         "reason": "Batrider lassos a target with Flaming Lasso and drags it into the team, and Bristleback can't farm through that pressure.",
         "reason_th": "Batrider ล็อกเป้าด้วย Flaming Lasso แล้วลากเข้าหาทีม และ Bristleback ฟาร์มผ่านแรงกดดันนี้ได้ยาก"
       },
       {
         "hero_id": 19,
-        "delta": -0.0443,
+        "delta": -0.0427,
         "reason": "Tiny tosses and stuns a single target for instant burst, out-trading Bristleback in melee range.",
         "reason_th": "Tiny Toss และสตันเป้าหมายเดี่ยวเพื่อเบิร์สต์ทันที และเทรดดาเมจชนะ Bristleback ในระยะประชิด"
       },
       {
-        "hero_id": 26,
-        "delta": -0.0401,
-        "reason": "Lion chains two disables into a point-blank Finger of Death execute, shutting Bristleback down before the farm comes online.",
-        "reason_th": "Lion ร้อยสองสกิลคุมก่อนปิดจ๊อบด้วย Finger of Death ระยะประชิด และกด Bristleback ไม่ให้ขึ้นมาเป็นแครรี่ได้"
+        "hero_id": 88,
+        "delta": -0.0422,
+        "reason": "Nyx Assassin blinks in with Impale and Spiked Carapace to punish casters, shutting Bristleback down before the farm comes online.",
+        "reason_th": "Nyx Assassin blink เข้ามาด้วย Impale และ Spiked Carapace เพื่อลงโทษสายคาสเตอร์ และกด Bristleback ไม่ให้ขึ้นมาเป็นแครรี่ได้"
       },
       {
-        "hero_id": 88,
-        "delta": -0.0391,
-        "reason": "Nyx Assassin blinks in with Impale and Spiked Carapace to punish casters, keeping Bristleback from farming or fighting freely.",
-        "reason_th": "Nyx Assassin blink เข้ามาด้วย Impale และ Spiked Carapace เพื่อลงโทษสายคาสเตอร์ ทำให้ Bristleback ฟาร์มหรือสู้ได้ไม่สะดวก"
+        "hero_id": 26,
+        "delta": -0.0403,
+        "reason": "Lion chains two disables into a point-blank Finger of Death execute, keeping Bristleback from farming or fighting freely.",
+        "reason_th": "Lion ร้อยสองสกิลคุมก่อนปิดจ๊อบด้วย Finger of Death ระยะประชิด ทำให้ Bristleback ฟาร์มหรือสู้ได้ไม่สะดวก"
       },
       {
         "hero_id": 51,
-        "delta": -0.0354,
+        "delta": -0.0355,
         "reason": "Clockwerk hooks in with Hookshot and pins a target alone with Power Cogs and Battery Assault, winning the melee brawl against Bristleback.",
         "reason_th": "Clockwerk เกี่ยวเข้ามาด้วย Hookshot และขังเป้าไว้คนเดียวด้วย Power Cogs และ Battery Assault ชนะการตะลุมบอนกับ Bristleback"
       },
       {
         "hero_id": 23,
-        "delta": -0.0352,
+        "delta": -0.0353,
         "reason": "Kunkka combos Torrent, X Marks the Spot, and Ghostship for huge AoE burst, and Bristleback can't match that up close.",
         "reason_th": "Kunkka คอมโบ Torrent, X Marks the Spot และ Ghostship เพื่อเบิร์สต์ AoE มหาศาล และ Bristleback สู้ไม่ได้ในระยะประชิด"
       },
       {
         "hero_id": 138,
-        "delta": -0.0347,
+        "delta": -0.0348,
         "reason": "Muerta kills from range and ignores physical attacks during Pierce the Veil, and Bristleback can't farm through that pressure.",
         "reason_th": "Muerta เก็บคิลจากระยะไกลและกันการโจมตีกายภาพระหว่าง Pierce the Veil และ Bristleback ฟาร์มผ่านแรงกดดันนี้ได้ยาก"
       },
       {
-        "hero_id": 84,
-        "delta": -0.0313,
-        "reason": "Ogre Magi tanks fights and lands multi-cast Fireblast and Ignite, out-trading Bristleback in melee range.",
-        "reason_th": "Ogre Magi ทนการต่อสู้และลง Fireblast กับ Ignite แบบมัลติคาสต์ และเทรดดาเมจชนะ Bristleback ในระยะประชิด"
-      },
-      {
         "hero_id": 114,
-        "delta": -0.031,
+        "delta": -0.0311,
         "reason": "Monkey King drops on a clumped team with Wukong's Command and stuns with Boundless Strike, shutting Bristleback down before the farm comes online.",
         "reason_th": "Monkey King ลงใส่ทีมที่รวมกลุ่มด้วย Wukong's Command และสตันด้วย Boundless Strike และกด Bristleback ไม่ให้ขึ้นมาเป็นแครรี่ได้"
       },
       {
+        "hero_id": 84,
+        "delta": -0.029,
+        "reason": "Ogre Magi tanks fights and lands multi-cast Fireblast and Ignite, out-trading Bristleback in melee range.",
+        "reason_th": "Ogre Magi ทนการต่อสู้และลง Fireblast กับ Ignite แบบมัลติคาสต์ และเทรดดาเมจชนะ Bristleback ในระยะประชิด"
+      },
+      {
         "hero_id": 80,
-        "delta": -0.0285,
+        "delta": -0.0286,
         "reason": "Lone Druid snowballs with a tanky Spirit Bear that carries the items, fighting from range while Bristleback struggles against magical burst and percent-based damage.",
         "reason_th": "Lone Druid สโนว์บอลด้วย Spirit Bear ที่ถึกและถือไอเทม สู้จากระยะไกล ขณะที่ Bristleback ลำบากเมื่อเจอเบิร์สต์เวทย์และดาเมจแบบเปอร์เซ็นต์"
       },
       {
         "hero_id": 6,
-        "delta": -0.0237,
+        "delta": -0.0238,
         "reason": "Drow Ranger kites melee heroes with Gust silence and long-range physical damage, keeping Bristleback from farming or fighting freely.",
         "reason_th": "Drow Ranger ไคต์สายประชิดด้วยไซเลนซ์ Gust และดาเมจกายภาพระยะไกล ทำให้ Bristleback ฟาร์มหรือสู้ได้ไม่สะดวก"
       },
       {
         "hero_id": 73,
-        "delta": -0.0222,
+        "delta": -0.0223,
         "reason": "Alchemist stacks Acid Spray and Unstable Concoction while out-farming everyone, winning the melee brawl against Bristleback.",
         "reason_th": "Alchemist สแต็ก Acid Spray และ Unstable Concoction พร้อมฟาร์มไวกว่าใคร ชนะการตะลุมบอนกับ Bristleback"
       }
@@ -33273,87 +33273,87 @@
     "counters": [
       {
         "hero_id": 78,
-        "delta": 0.0629,
+        "delta": 0.0628,
         "reason": "Brewmaster's right-clicks struggle to get through Bristleback's tankiness.",
         "reason_th": "ดาเมจกายภาพของ Brewmaster ตีไม่เข้าความถึกของ Bristleback"
       },
       {
         "hero_id": 101,
-        "delta": 0.0568,
+        "delta": 0.0567,
         "reason": "Skywrath Mage is one of the squishiest heroes and dies to any lockdown, and Bristleback is well placed to exploit it.",
         "reason_th": "Skywrath Mage เป็นหนึ่งในฮีโร่ที่ตัวบางที่สุดและตายให้กับการคุมทุกชนิด และ Bristleback อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
       },
       {
-        "hero_id": 15,
-        "delta": 0.0495,
-        "reason": "Bristleback soaks Razor's physical damage and wins the long fight.",
-        "reason_th": "Bristleback รับดาเมจกายภาพของ Razor ไว้ได้และชนะในไฟต์ที่ยืดเยื้อ"
-      },
-      {
         "hero_id": 37,
-        "delta": 0.0488,
+        "delta": 0.051,
         "reason": "Bristleback tends to have the edge here: Warlock is squishy and gets blown up quickly.",
         "reason_th": "Bristleback มักได้เปรียบในแมตช์นี้ เพราะ Warlock ตัวบางและถูกเก็บได้ไวมาก"
       },
       {
+        "hero_id": 15,
+        "delta": 0.0493,
+        "reason": "Bristleback soaks Razor's physical damage and wins the long fight.",
+        "reason_th": "Bristleback รับดาเมจกายภาพของ Razor ไว้ได้และชนะในไฟต์ที่ยืดเยื้อ"
+      },
+      {
         "hero_id": 49,
-        "delta": 0.0393,
+        "delta": 0.0392,
         "reason": "Bristleback out-trades Dragon Knight in melee range.",
         "reason_th": "Bristleback เทรดดาเมจชนะ Dragon Knight ในระยะประชิด"
       },
       {
         "hero_id": 108,
-        "delta": 0.0383,
+        "delta": 0.0382,
         "reason": "Underlord lives on escapes, and Bristleback's lockdown lands before Underlord can use them.",
         "reason_th": "Underlord พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Bristleback จับได้ก่อนจะหนีทัน"
       },
       {
-        "hero_id": 16,
-        "delta": 0.0371,
-        "reason": "Bristleback's disables pin Sand King in place, taking away the mobility Sand King depends on.",
-        "reason_th": "สกิลคุมของ Bristleback ตรึง Sand King ไว้กับที่ ตัดความคล่องตัวที่ Sand King ต้องพึ่ง"
+        "hero_id": 46,
+        "delta": 0.0365,
+        "reason": "Bristleback's disables pin Templar Assassin in place, taking away the mobility Templar Assassin depends on.",
+        "reason_th": "สกิลคุมของ Bristleback ตรึง Templar Assassin ไว้กับที่ ตัดความคล่องตัวที่ Templar Assassin ต้องพึ่ง"
       },
       {
-        "hero_id": 46,
-        "delta": 0.0366,
-        "reason": "Templar Assassin is shut down by detection and AoE that strips Refraction, and Bristleback has the lockdown to exploit that.",
-        "reason_th": "Templar Assassin ถูกกดด้วยการเปิดแมพและ AoE ที่ลอก Refraction และ Bristleback มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
+        "hero_id": 16,
+        "delta": 0.0336,
+        "reason": "Sand King is fragile under focus, and Bristleback has the lockdown to exploit that.",
+        "reason_th": "Sand King ตัวเปราะเมื่อโดนโฟกัส และ Bristleback มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
       },
       {
         "hero_id": 64,
-        "delta": 0.0307,
+        "delta": 0.0305,
         "reason": "Jakiro is squishy and gets blown up quickly, which suits Bristleback's game plan.",
         "reason_th": "Jakiro ตัวบางและถูกเก็บได้ไวมาก ซึ่งเข้าทางแผนการเล่นของ Bristleback"
       },
       {
-        "hero_id": 119,
-        "delta": 0.0305,
-        "reason": "Dark Willow lives on escapes, and Bristleback's lockdown lands before Dark Willow can use them.",
-        "reason_th": "Dark Willow พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Bristleback จับได้ก่อนจะหนีทัน"
-      },
-      {
-        "hero_id": 126,
-        "delta": 0.028,
-        "reason": "Bristleback's disables pin Void Spirit in place, taking away the mobility Void Spirit depends on.",
-        "reason_th": "สกิลคุมของ Bristleback ตรึง Void Spirit ไว้กับที่ ตัดความคล่องตัวที่ Void Spirit ต้องพึ่ง"
-      },
-      {
         "hero_id": 98,
-        "delta": 0.0276,
-        "reason": "Timbersaw struggles against pure damage and break effects, and Bristleback has the lockdown to exploit that.",
-        "reason_th": "Timbersaw ลำบากเมื่อเจอ pure damage และเอฟเฟกต์ Break และ Bristleback มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
+        "delta": 0.0303,
+        "reason": "Timbersaw lives on escapes, and Bristleback's lockdown lands before Timbersaw can use them.",
+        "reason_th": "Timbersaw พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Bristleback จับได้ก่อนจะหนีทัน"
       },
       {
-        "hero_id": 105,
-        "delta": 0.0275,
-        "reason": "Techies is squishy and gets blown up quickly, and Bristleback is well placed to exploit it.",
-        "reason_th": "Techies ตัวบางและถูกเก็บได้ไวมาก และ Bristleback อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
+        "hero_id": 119,
+        "delta": 0.0303,
+        "reason": "Bristleback's disables pin Dark Willow in place, taking away the mobility Dark Willow depends on.",
+        "reason_th": "สกิลคุมของ Bristleback ตรึง Dark Willow ไว้กับที่ ตัดความคล่องตัวที่ Dark Willow ต้องพึ่ง"
       },
       {
         "hero_id": 20,
-        "delta": 0.0265,
-        "reason": "Vengeful Spirit lives on escapes, and Bristleback's lockdown lands before Vengeful Spirit can use them.",
-        "reason_th": "Vengeful Spirit พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Bristleback จับได้ก่อนจะหนีทัน"
+        "delta": 0.0302,
+        "reason": "Vengeful Spirit is squishy and gets blown up quickly, and Bristleback has the lockdown to exploit that.",
+        "reason_th": "Vengeful Spirit ตัวบางและถูกเก็บได้ไวมาก และ Bristleback มีสกิลล็อกที่ใช้จุดนี้ได้เต็มที่"
+      },
+      {
+        "hero_id": 126,
+        "delta": 0.0278,
+        "reason": "Void Spirit lives on escapes, and Bristleback's lockdown lands before Void Spirit can use them.",
+        "reason_th": "Void Spirit พึ่งการเคลื่อนที่เอาตัวรอด แต่สกิลล็อกของ Bristleback จับได้ก่อนจะหนีทัน"
+      },
+      {
+        "hero_id": 105,
+        "delta": 0.0273,
+        "reason": "Techies is squishy and gets blown up quickly, and Bristleback is well placed to exploit it.",
+        "reason_th": "Techies ตัวบางและถูกเก็บได้ไวมาก และ Bristleback อยู่ในจุดที่ใช้ประโยชน์จากตรงนั้นได้"
       }
     ],
     "synergies": [
@@ -43494,7 +43494,7 @@
     ]
   },
   "meta": {
-    "last_updated": "2026-12-19T16:47:44.419Z",
+    "last_updated": "2026-12-19T21:01:58.456Z",
     "patch": "7.42",
     "patch_first_seen": "2026-11-19T15:30:13.470Z",
     "low_sample_warning": false
